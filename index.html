@@ -36,6 +36,7 @@
 <link rel="stylesheet" href="hero-scroll.css?v=complete-artwork1">
 <script>
 document.documentElement.classList.add('page-loading');
+document.addEventListener('seamoss:ready', () => performance.mark('seamoss:intro-finished'), { once: true });
 setTimeout(() => {
   document.documentElement.classList.remove('page-loading');
   document.dispatchEvent(new Event('seamoss:load-timeout'));
@@ -47,7 +48,7 @@ setTimeout(() => {
 <link rel="stylesheet" href="blend-finder.css?v=owner2">
 <script type="module" src="blend-finder.js?v=owner2"></script>
 <link rel="stylesheet" href="analytics.css?v=1">
-<script src="analytics.js?v=1" defer></script>
+<script src="analytics.js?v=3" defer></script>
 <link rel="stylesheet" href="/navigation.css?v=1">
 <script src="/navigation.js?v=2" defer></script>
 <script type="application/ld+json">
@@ -198,8 +199,10 @@ setTimeout(() => {
   ]
 }
 </script>
-<link rel="stylesheet" href="welcome-offer.css?v=2">
+<link rel="stylesheet" href="welcome-offer.css?v=3">
 <script src="welcome-offer.js?v=1" defer></script>
+<link rel="stylesheet" href="email-signup.css?v=4">
+<script src="email-signup.js?v=6" defer></script>
 </head>
 <body>
 <!-- Client gel colour corrections preserve neutral lid pixels, highlights and black logos. -->
@@ -422,12 +425,33 @@ setTimeout(() => {
 <details><summary>Can I use these blends during pregnancy or breastfeeding?<b aria-hidden="true">+</b></summary><p>Manuka Glow (Expecting Mother Edition) is the only blend we offer for expectant mothers. It contains Seamoss, Manuka honey and lemon, with no maca or ginseng. This is a separate recipe from our original Manuka Glow. Check the full ingredients with your GP, midwife or pharmacist before use to confirm it is suitable for you, especially if you are unsure. If you are breastfeeding, ask your GP, midwife or pharmacist before using any blend. Avoid blends containing ashwagandha during pregnancy or breastfeeding.</p></details>
 </div></section>
 <section class="welcome-offer section-wrap" id="welcome-offer" aria-labelledby="welcome-offer-heading">
-<div class="welcome-offer-copy"><span class="tiny-label">A LITTLE THANK YOU</span><h2 id="welcome-offer-heading">Your next jar.<br>With 5% off.</h2><p>Give the wheel a spin for your welcome code. Every spin gives you the same 5% discount.</p><button class="button button-dark" type="button" data-welcome-spin hidden>Spin for 5% off</button><p class="welcome-offer-terms">For one-time orders. Enter your code in the voucher box at Square checkout. One voucher per order. Free delivery needs a jar subtotal of £50 after discounts. A £50 bundle falls below this with WELCOME5, so check the final delivery charge before paying.</p><div class="welcome-signup"><h3>Stay in the loop.</h3><p>Join Super Seamoss emails for news and offers.</p><a class="welcome-signup-link" href="https://squareup.com/customer-programs/enroll/i8DYS1SEYwBz/marketing" target="_blank" rel="noopener noreferrer">Sign up for emails <span class="welcome-signup-external">(opens Square in a new tab)</span></a><p class="welcome-signup-note">Joining is optional. Your 5% code is available here without signing up.</p></div></div>
+<div class="welcome-offer-copy"><span class="tiny-label">A LITTLE THANK YOU</span><h2 id="welcome-offer-heading">Your next jar.<br>With 5% off.</h2><p>Give the wheel a spin for your welcome code. Every spin gives you the same 5% discount.</p><button class="button button-dark" type="button" data-welcome-spin hidden>Spin for 5% off</button><p class="welcome-offer-terms">For one-time orders. Enter your code in the voucher box at Square checkout. One voucher per order. Free delivery needs a jar subtotal of £50 after discounts. A £50 bundle falls below this with WELCOME5, so check the final delivery charge before paying.</p><div class="welcome-signup"><h3>Stay in the loop.</h3><p>Get new blend announcements, restock updates and offers by email.</p><a class="welcome-signup-link" href="https://squareup.com/customer-programs/enroll/i8DYS1SEYwBz/marketing" data-email-signup="welcome_offer">Sign up for emails <span aria-hidden="true">↗</span></a></div></div>
 <div class="welcome-wheel-wrap"><div class="welcome-wheel" aria-hidden="true"><div class="welcome-wheel-disc"><span>5%</span><span>5%</span><span>5%</span><span>5%</span></div><div class="welcome-wheel-hub">SUPER<br>SEAMOSS</div></div><div class="welcome-reward" aria-live="polite" aria-atomic="true"><p>Your 5% code</p><strong>WELCOME5</strong><p>Use it at checkout.</p></div><a class="welcome-shop-link" href="#order-options">Choose your jar</a></div>
 </section>
 <section class="final-cta" id="contact"><div class="section-wrap"><span class="tiny-label reveal">A PURPOSE BEHIND EVERY JAR</span><h2 class="reveal">Find your blend.<br><span>Build your routine.</span></h2><a class="button button-dark reveal" href="#order-options">Build your order <span aria-hidden="true">+</span></a><a class="contact-link" href="#collection">Explore all 15 blends</a></div></section>
 </main>
-<footer class="site-footer section-wrap"><div class="footer-top"><a href="#top" class="brand" aria-label="Super Seamoss, back to top"><img src="assets/logo-mark.webp" alt="Super Seamoss original logo" width="65" height="65" loading="lazy" decoding="async"><span>Super <span class="brand-word">Seamoss</span><small>SEAMOSS GEL. DAILY NOURISHMENT.</small></span></a><p>Seamoss at the foundation.<br>Your routine, your blend.</p><a href="#top" class="text-link">Back to the top <span aria-hidden="true">+</span></a></div><div class="footer-bottom"><span>© 2026 Super Seamoss</span><a href="#welcome-offer">5% welcome offer</a><button type="button" data-analytics-settings>Cookie settings</button><a href="https://www.instagram.com/super.seamoss/" target="_blank" rel="noopener">Instagram</a><a href="mailto:info@superseamoss.co.uk">Contact us</a></div></footer>
+<footer class="site-footer section-wrap"><div class="footer-top"><a href="#top" class="brand" aria-label="Super Seamoss, back to top"><img src="assets/logo-mark.webp" alt="Super Seamoss original logo" width="65" height="65" loading="lazy" decoding="async"><span>Super <span class="brand-word">Seamoss</span><small>SEAMOSS GEL. DAILY NOURISHMENT.</small></span></a><p>Seamoss at the foundation.<br>Your routine, your blend.</p><a href="#top" class="text-link">Back to the top <span aria-hidden="true">+</span></a></div><div class="footer-bottom"><span>© 2026 Super Seamoss</span><a href="#welcome-offer">5% welcome offer</a><a href="https://squareup.com/customer-programs/enroll/i8DYS1SEYwBz/marketing" data-email-signup="footer">Email updates</a><button type="button" data-analytics-settings>Cookie settings</button><a href="https://www.instagram.com/super.seamoss/" target="_blank" rel="noopener">Instagram</a><a href="mailto:info@superseamoss.co.uk">Contact us</a></div></footer>
+<dialog class="email-signup-dialog" id="email-signup-dialog" aria-labelledby="email-signup-heading" aria-describedby="email-signup-description">
+  <div class="email-signup-content">
+    <div class="email-signup-feature">
+      <img class="email-signup-image" src="assets/blends/manuka-glow-wet-768.webp?v=wet1" alt="" width="768" height="512" loading="lazy" decoding="async">
+      <div class="email-signup-intro">
+        <h2 id="email-signup-heading" tabindex="-1" autofocus>Want a discount?</h2>
+        <p id="email-signup-description">Sign up for email offers.</p>
+      </div>
+    </div>
+    <form class="email-signup-dismiss" method="dialog">
+      <button class="email-signup-close" type="submit" aria-label="Close email signup">×</button>
+    </form>
+    <div class="email-signup-panel">
+      <div class="email-signup-frame" aria-busy="true">
+        <p class="email-signup-loading">Loading signup form…</p>
+        <iframe title="Super Seamoss email signup on Square" data-src="https://squareup.com/customer-programs/enroll/i8DYS1SEYwBz/marketing" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+      </div>
+      <p class="email-signup-footer">Unsubscribe anytime.</p>
+    </div>
+  </div>
+</dialog>
 <dialog class="product-dialog" aria-labelledby="product-dialog-title"><button class="close-button" aria-label="Close blend details">Close</button><div class="product-dialog-grid"><div class="product-dialog-art"><img id="product-dialog-image" alt="" width="1536" height="1024"></div><div class="product-dialog-copy"><p class="eyebrow">The Super Seamoss collection</p><h2 id="product-dialog-title"></h2><p id="product-dialog-description"></p><a class="button" id="product-dialog-buy" href="#order-choices" data-order-blend="manuka-glow">Buy Now</a><h3 class="ingredient-label">Featured ingredients</h3><ul id="product-dialog-ingredients"></ul><p class="product-note" id="product-dialog-note" hidden></p><div id="product-dialog-recipes" hidden><p class="product-note">Our Expecting Mother Edition option is a three-ingredient recipe: Seamoss, Manuka honey and lemon, with no maca or ginseng.</p><a class="inline-link" href="#order-choices" data-order-blend="manuka-glow">Choose your Manuka Glow recipe <span aria-hidden="true">+</span></a></div><p class="product-note">This thyroid advice applies to every sea moss product we sell. If you have a thyroid condition, including an underactive thyroid (hypothyroidism) or overactive thyroid (hyperthyroidism), do not use our sea moss products unless your thyroid specialist confirms they are suitable for you.</p><p class="ingredient-footnote">Confirm the full ingredients and allergens with the team before ordering.</p><a class="inline-link" href="https://www.instagram.com/super.seamoss/" target="_blank" rel="noopener">Enquire on Instagram <span aria-hidden="true">+</span></a><a class="inline-link" id="product-dialog-source" target="_blank" rel="noopener">See the original post <span aria-hidden="true">+</span></a></div></div></dialog>
 <section class="analytics-consent" aria-label="Analytics cookie choices" hidden>
 <strong>Help us improve Super Seamoss</strong>

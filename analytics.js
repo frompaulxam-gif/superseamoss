@@ -40,6 +40,17 @@
   }
   banner.querySelectorAll('[data-analytics-choice]').forEach(button => button.addEventListener('click', () => choose(button.dataset.analyticsChoice)));
   settings.addEventListener('click', () => { banner.hidden = false; banner.querySelector('button').focus({preventScroll:true}); });
+  function trackSignup(event, source) {
+    if (loaded && read() === 'accepted') {
+      gtag('event', event, { signup_source: source });
+    }
+  }
+  document.querySelectorAll('[data-email-signup]').forEach(link => link.addEventListener('click', () => {
+    trackSignup('email_signup_click', link.dataset.emailSignup);
+  }));
+  document.addEventListener('seamoss:email-signup-view', event => {
+    trackSignup('email_signup_view', event.detail.source);
+  });
   const consent = read();
   banner.hidden = consent !== null;
   if (consent === 'accepted') start();
