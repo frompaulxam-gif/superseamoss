@@ -1,5 +1,5 @@
-import { blends } from './blend-preview-data.mjs?v=ingredient-capitals1';
-import { manukaRecipes, selectedBlend } from './blend-recipes.mjs?v=ingredient-capitals1';
+import { blends } from './blend-preview-data.mjs?v=apex1';
+import { manukaRecipes, selectedBlend } from './blend-recipes.mjs?v=apex1';
 
 export function createBlendPickers(form, selects) {
   const pickers = selects.map((select, jarIndex) => {
@@ -50,7 +50,7 @@ export function createBlendPickers(form, selects) {
     });
     const footer = document.createElement('p');
     footer.className = 'blend-picker-hint';
-    footer.textContent = '15 blends · choose your favourite';
+    footer.textContent = `${choices.length} blends · choose your favourite`;
     const recipes = document.createElement('fieldset');
     recipes.className = 'order-choice blend-recipe';
     const legend = document.createElement('legend');

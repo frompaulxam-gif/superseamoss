@@ -22,7 +22,8 @@
 @media(max-width:700px){.blend-picker-track{gap:10px}.blend-picker-selected{font-size:12px}.blend-picker-name{font-size:11px}.blend-picker-frame{padding:6px}.blend-picker-header{gap:8px}}
 @media(prefers-reduced-motion:reduce){.blend-picker-frame,.blend-picker-photo{transition:none}}
 .paused .blend-picker-arrow,.paused .blend-picker-frame,.paused .blend-picker-photo{transition:none}
-@container blend-options (min-width:460px){.blend-picker-track{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@container blend-options (min-width:360px){.blend-picker-track{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@container blend-options (width < 360px){.blend-picker-choice:last-child:nth-child(3n+1){grid-column:2}}
 
 /* Per-jar Manuka recipes share the form's native, keyboard-accessible radio style. */
 .blend-recipe{padding:16px 0 18px;margin:0 0 16px;border-bottom:1px solid var(--line)}

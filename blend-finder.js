@@ -1,4 +1,4 @@
-import { blends, ingredients } from './blend-preview-data.mjs?v=ingredient-capitals1';
+import { blends, ingredients } from './blend-preview-data.mjs?v=apex1';
 import { priceOrder, money } from './order-pricing.mjs?v=taster1';
 
 // Health interests only select guidance. Product matches come from flavour choices.
@@ -6,6 +6,7 @@ const flavourMatches = {
   simple: ['ocean-gold'],
   citrus: ['manuka-glow', 'lychee-citrus-glow', 'immunity-booster'],
   fruity: ['sublime-strawberry', 'wonder-woman', 'immunity-booster'],
+  'cherry-acai': ['apex-vitality', 'immunity-booster', 'sublime-strawberry'],
   warming: ['gut-health-booster', 'rich-clarification', 'cellular-reset'],
   botanical: ['onyx-purity', 'emerald-cleanse', 'ocean-vitality'],
   discovery: ['ocean-gold', 'manuka-glow', 'lychee-citrus-glow']

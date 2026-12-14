@@ -166,6 +166,18 @@ export const ingredients = [
   {
     "id": "black-seed-honey",
     "name": "Black Seed Honey"
+  },
+  {
+    "id": "black-cherry",
+    "name": "Black Cherry"
+  },
+  {
+    "id": "acai-berry",
+    "name": "Açaí Berry"
+  },
+  {
+    "id": "pine-pollen",
+    "name": "Pine Pollen"
   }
 ];
 
@@ -349,5 +361,18 @@ export const blends = [
     ],
     "accent": "#29472b",
     "cell": 14
+  },
+  {
+    "id": "apex-vitality",
+    "name": "Apex Vitality",
+    "ingredients": [
+      "black-cherry",
+      "acai-berry",
+      "reishi",
+      "pine-pollen",
+      "ginseng"
+    ],
+    "accent": "#684554",
+    "cell": 15
   }
 ];

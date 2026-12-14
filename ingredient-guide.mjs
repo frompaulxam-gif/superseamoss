@@ -18,6 +18,9 @@ export const ingredientNotes = {
   'mondia': ['Aromatic root', 'Mondia is an African climbing plant known for its aromatic roots.', 'The root’s scent is often compared with vanilla, with ginger or liquorice notes. It is paired with vanilla, damiana and ginseng in All Night Long.', 'https://pza.sanbi.org/mondia-whitei'],
   'damiana': ['Botanical leaf', 'Damiana is a common name for Turnera diffusa, a shrub with aromatic leaves.', 'It is one of the botanical ingredients in All Night Long, alongside mondia, ginseng and vanilla.', 'https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A836578-1/general-information'],
   'vanilla': ['Spice', 'Vanilla comes from the cured seed pods of a climbing orchid.', 'Its familiar sweet aroma rounds out stronger flavours. In All Night Long it accompanies mondia, damiana and ginseng.'],
+  'black-cherry': ['Fruit', 'Black Cherry is one of the two fruits in Apex Vitality.', 'It pairs with Açaí Berry in this blend. Ruby Radiance uses Red Cherry instead.'],
+  'acai-berry': ['Fruit', 'Açaí Berry is a small, dark purple fruit.', 'In Apex Vitality, it joins Black Cherry, Reishi, Pine Pollen and Panax Ginseng.'],
+  'pine-pollen': ['Botanical', 'Pine Pollen comes from pine trees.', 'Apex Vitality combines it with Reishi and Panax Ginseng in a base of Seamoss, Black Cherry and Açaí Berry.'],
   'red-cherry': ['Fruit', 'Red cherries are stone fruits with a balance of sweetness and tartness.', 'Ruby Radiance pairs cherry with mango, key lime, tamarind and moringa for a fruit-led combination.'],
   'tamarind': ['Fruit', 'Tamarind grows in pods containing a sticky pulp with a distinctive sweet-sour taste.', 'Its tangy character adds contrast to sweeter fruit and honey-based flavours.'],
   'moringa': ['Botanical', 'Moringa is a tropical tree also known as the drumstick tree. Its leaves are used as a food ingredient.', 'It brings a botanical element to several recipes in the range, alongside fruit, herbs and the Seamoss base.'],
@@ -69,7 +72,7 @@ export function createIngredientGuide(ingredients, blends) {
     paragraphs[0].textContent = intro;
     paragraphs[1].textContent = detail;
     const featured = blends.filter(blend => blend.ingredients.includes(id)).map(blend => blend.name);
-    dialog.querySelector('.ingredient-guide-blends').textContent = id === 'sea-moss' ? 'The foundation of all 15 blends.' : `Featured in: ${featured.join(' · ') || 'Check the current jar label'}.`;
+    dialog.querySelector('.ingredient-guide-blends').textContent = id === 'sea-moss' ? `The foundation of all ${blends.length} blends.` : `Featured in: ${featured.join(' · ') || 'Check the current jar label'}.`;
     const link = dialog.querySelector('.ingredient-guide-source');
     link.hidden = !source;
     if (source) link.href = source;
