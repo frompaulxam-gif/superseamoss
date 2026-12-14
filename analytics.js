@@ -51,6 +51,16 @@
   document.addEventListener('seamoss:email-signup-view', event => {
     trackSignup('email_signup_view', event.detail.source);
   });
+  // Measure shop interactions only. Never include the finder answers or copied order text.
+  document.addEventListener('click', event => {
+    if (!loaded || read() !== 'accepted') return;
+    const control = event.target.closest('a, button');
+    if (!control) return;
+    if (control.matches('.honey-feature [data-order-blend]')) gtag('event', 'seductive_honey_buy_click');
+    else if (control.matches('[data-review-full]')) gtag('event', 'review_expand');
+    else if (control.matches('.reviews-shop a, .review-title [data-order-blend]')) gtag('event', 'review_shop_click');
+    else if (control.matches('.order-square .order-actions .button-dark:enabled')) gtag('event', 'square_checkout_click');
+  });
   const consent = read();
   banner.hidden = consent !== null;
   if (consent === 'accepted') start();

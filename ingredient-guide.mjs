@@ -44,6 +44,9 @@ export const ingredientNotes = {
   'neem': ['Botanical', 'Neem is a tropical tree also known as Azadirachta indica.', 'It is included as a botanical ingredient in Emerald Cleanse. Ask the team about the plant part and preparation used in the current recipe.'],
   'nettle': ['Leaf', 'Nettle leaf comes from the nettle plant and is used in prepared foods and herbal infusions.', 'It is one of the leafy botanical ingredients in Emerald Cleanse, alongside moringa and other herbs.'],
   'soursop': ['Fruit', 'Soursop is a tropical fruit with a green, spiny skin and soft, pale flesh.', 'Its fruit has a sweet-tart character. It is listed alongside leafy botanicals and black seed honey in Emerald Cleanse.'],
+  'honey': ['Honey', 'Honey gives Seductive Honey its sweetness.', 'This recipe pairs honey with lemon juice and four botanicals. It is not suitable for a vegan diet.'],
+  'lemon-juice': ['Citrus juice', 'Lemon juice brings a tart citrus flavour to Seductive Honey.', 'It balances the sweetness of the honey in the sea moss gel.'],
+  'tribulus': ['Botanical', 'Tribulus terrestris is one of the four botanicals in Seductive Honey.', 'The other three are maca root, Tongkat Ali and Panax ginseng.'],
   'black-seed-honey': ['Honey-based ingredient', 'Black seed honey is the honey-based ingredient listed in Emerald Cleanse.', 'Honey brings sweetness to the blend and is not vegan. Ask the team about the exact black seed preparation and full ingredients used.']
 };
 
@@ -67,7 +70,7 @@ export function createIngredientGuide(ingredients, blends) {
     const [category, intro, detail, source] = ingredientNotes[id];
     title.textContent = ingredient.name;
     dialog.querySelector('.ingredient-guide-category').textContent = category;
-    dialog.querySelector('img').src = new URL(`./assets/preview/ingredients-fit/${id}.webp?v=fit3`, import.meta.url).href;
+    dialog.querySelector('img').src = new URL(`./assets/preview/ingredients-fit/${ingredient.image || id}.webp?v=fit3`, import.meta.url).href;
     const paragraphs = dialog.querySelectorAll('.ingredient-guide-copy p');
     paragraphs[0].textContent = intro;
     paragraphs[1].textContent = detail;

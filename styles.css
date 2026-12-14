@@ -386,3 +386,36 @@ html{scroll-padding-top:112px}
 @media(max-width:380px){.blend-actions{gap:8px 16px}.blend-actions .blend-buy{padding:12px 18px}}
 
 .taster-promo .button:disabled{opacity:.65;cursor:not-allowed;transform:none}
+
+/* The last recipe spans the row, preserving both product links. */
+.honey-feature{grid-column:1/-1;border:0;padding:0;background:#f3e8ce;border-radius:16px;overflow:hidden}
+.honey-layout{display:grid;grid-template-columns:44% 1fr;gap:5%;align-items:center;padding:clamp(28px,4vw,68px)}
+.honey-art{position:relative;isolation:isolate;width:100%;max-width:510px;margin:auto;aspect-ratio:1.18}
+.honey-art::before{content:"";position:absolute;inset:-12%;background:radial-gradient(ellipse,#f7cb6c80,transparent 69%);z-index:-1}
+.honey-art img{position:absolute;filter:drop-shadow(0 12px 9px #7c551926)}
+.honey-art .honey-jar{width:78%;left:11%;top:0}
+.honey-art .honey-lemon{width:34%;left:0;bottom:-2%;transform:rotate(-12deg)}
+.honey-art .honey-dipper{width:37%;right:-1%;bottom:-4%}
+.honey-copy{max-width:580px;min-width:0}
+.honey-copy h3{font-size:clamp(32px,4vw,64px);line-height:1.04;letter-spacing:-.045em;margin:14px 0 16px}
+.honey-copy p{color:#4b463a}
+.honey-copy .honey-recipe{font-size:clamp(16px,1.35vw,20px);line-height:1.5;max-width:44ch}
+.honey-copy .honey-prices{display:flex;align-items:center;color:var(--ink);font-size:15px;margin:22px 0}
+.honey-prices span+span{margin-left:20px;padding-left:20px;border-left:1px solid #23272245}
+.honey-prices strong{font-size:21px;margin-left:4px}
+.honey-copy .button{display:inline-flex;min-width:200px;gap:36px;font-size:16px;padding:16px 24px}
+.honey-copy .honey-options{font-size:14px;margin:12px 0 22px}
+.honey-copy .honey-advice{font-size:13px;padding-top:16px;border-top:1px solid var(--line);margin:0}
+.honey-copy .honey-advice a{font-size:inherit;display:inline;text-decoration:underline;text-underline-offset:3px;border:0}
+.honey-copy .product-care{margin-top:6px;padding:0}
+.honey-copy .product-care summary{font-weight:600;font-size:14px}
+@media(max-width:800px){
+ .honey-layout{grid-template-columns:1fr;gap:20px;padding:24px clamp(18px,6vw,48px)}
+ .honey-art{width:min(74%,280px)}
+ .honey-copy{margin:auto}
+ .honey-copy h3{font-size:clamp(29px,7.8vw,46px);margin:10px 0}
+ .honey-copy .honey-prices{margin:16px 0;font-size:14px}
+ .honey-prices span+span{margin-left:12px;padding-left:12px}
+ .honey-prices strong{font-size:18px}
+ .honey-copy .button{width:100%;min-width:0}
+}

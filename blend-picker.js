@@ -1,5 +1,5 @@
-import { blends } from './blend-preview-data.mjs?v=apex1';
-import { manukaRecipes, selectedBlend } from './blend-recipes.mjs?v=apex1';
+import { blends } from './blend-preview-data.mjs?v=honey1';
+import { manukaRecipes, selectedBlend } from './blend-recipes.mjs?v=honey1';
 
 export function createBlendPickers(form, selects) {
   const pickers = selects.map((select, jarIndex) => {

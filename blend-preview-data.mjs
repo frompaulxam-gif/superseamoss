@@ -178,6 +178,20 @@ export const ingredients = [
   {
     "id": "pine-pollen",
     "name": "Pine Pollen"
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "image": "manuka-honey"
+  },
+  {
+    "id": "lemon-juice",
+    "name": "Lemon Juice",
+    "image": "lemon"
+  },
+  {
+    "id": "tribulus",
+    "name": "Tribulus Terrestris"
   }
 ];
 
@@ -374,5 +388,19 @@ export const blends = [
     ],
     "accent": "#684554",
     "cell": 15
+  },
+  {
+    "id": "seductive-honey",
+    "name": "Seductive Honey",
+    "ingredients": [
+      "honey",
+      "lemon-juice",
+      "tribulus",
+      "maca",
+      "tongkat-ali",
+      "ginseng"
+    ],
+    "accent": "#edcf8c",
+    "cell": 16
   }
 ];

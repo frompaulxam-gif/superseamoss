@@ -37,3 +37,5 @@ body.review-open{overflow:hidden}
 .reviews-all{display:flex;justify-content:center;padding:8px 5% 0}
 .site-header nav a[aria-current="page"]{border-bottom-color:var(--ink)}
 @media(min-width:1001px) and (max-width:1180px){.header-order{display:none}}
+
+.review-excerpt{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#59624f;margin-top:10px}

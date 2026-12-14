@@ -1,6 +1,6 @@
-import { createIngredientGuide } from './ingredient-guide.mjs?v=apex1';
-import { blends, ingredients } from './blend-preview-data.mjs?v=apex1';
-import { selectedBlend } from './blend-recipes.mjs?v=apex1';
+import { createIngredientGuide } from './ingredient-guide.mjs?v=honey1';
+import { blends, ingredients } from './blend-preview-data.mjs?v=honey1';
+import { selectedBlend } from './blend-recipes.mjs?v=honey1';
 
 export function createBlendPreview(form, selects) {
   const root = document.querySelector('.blend-preview');
@@ -77,7 +77,7 @@ export function createBlendPreview(form, selects) {
       photo.className = 'blend-ingredient-photo';
       photo.setAttribute('aria-hidden', 'true');
       // Individual contain-sized cutouts avoid cropping or neighbouring sprite fragments.
-      photo.style.setProperty('--ingredient-image', `url("${new URL(`./assets/preview/ingredients-fit/${id}.webp?v=fit3`, import.meta.url).href}")`);
+      photo.style.setProperty('--ingredient-image', `url("${new URL(`./assets/preview/ingredients-fit/${ingredient.image || id}.webp?v=fit3`, import.meta.url).href}")`);
       const label = document.createElement('span');
       label.className = 'blend-ingredient-name';
       label.textContent = ingredient.name;
@@ -191,7 +191,7 @@ export function createBlendPreview(form, selects) {
 
   function loadArtwork() {
     if (loading) return loading;
-    loading = Promise.all([...blends.map(item => `jars-fit/${item.id}.webp?v=edges-clean1`), ...ingredients.map(item => `ingredients-fit/${item.id}.webp?v=fit3`)].map(async asset => {
+    loading = Promise.all([...blends.map(item => `jars-fit/${item.id}.webp?v=edges-clean1`), ...ingredients.map(item => `ingredients-fit/${item.image || item.id}.webp?v=fit3`)].map(async asset => {
       const image = new Image();
       image.src = new URL(`./assets/preview/${asset}`, import.meta.url).href;
       await image.decode();

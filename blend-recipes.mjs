@@ -1,4 +1,4 @@
-import { blends } from './blend-preview-data.mjs?v=apex1';
+import { blends } from './blend-preview-data.mjs?v=honey1';
 
 export const manukaRecipes = [
   {
