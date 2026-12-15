@@ -46,10 +46,16 @@
     }
   }
   document.querySelectorAll('[data-email-signup]').forEach(link => link.addEventListener('click', () => {
-    trackSignup('email_signup_click', link.dataset.emailSignup);
+    trackSignup('wheel_click', link.dataset.emailSignup);
   }));
   document.addEventListener('seamoss:email-signup-view', event => {
-    trackSignup('email_signup_view', event.detail.source);
+    trackSignup('wheel_view', event.detail.source);
+  });
+  document.addEventListener('seamoss:wheel', event => {
+    const action = event.detail?.action;
+    if (loaded && read() === 'accepted' && ['entry_success','entry_error','reveal','shop','instant_spin','instant_reveal','instant_copy','instant_shop'].includes(action)) {
+      gtag('event', 'wheel_' + action);
+    }
   });
   // Measure shop interactions only. Never include the finder answers or copied order text.
   document.addEventListener('click', event => {
